@@ -1,4 +1,4 @@
-#Keyboard shortcuts in Skov
+In Skov, keyboard shortcuts don't use the Command or Control key.
 
 <table>
 <tr><td>v</td><td>New sub-vocabulary in vocabulary</td></tr>
