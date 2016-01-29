@@ -12,4 +12,8 @@ In Skov, keyboard shortcuts don't use the Command or Control key.
 <tr><td>m</td><td>More inputs on the word under the cursor</td></tr>
 <tr><td>l</td><td>Less inputs on the word under the cursor</td></tr>
 <tr><td>backspace</td><td>Run word and show result</td></tr>
+<tr><td>up arrow</td><td>Show previous word</td></tr>
+<tr><td>down arrow</td><td>Show next word</td></tr>
+<tr><td>h</td><td>Show help</td></tr>
+<tr><td>s</td><td>Save</td></tr>
 </table>
