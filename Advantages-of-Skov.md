@@ -1,4 +1,4 @@
-### Compared to text-based languages
+### Compared to most text-based languages
 
 <table>
 <tr><th>Skov</th><th>The average text-based language</th></tr>
@@ -15,6 +15,23 @@
 <tr><td></td><td></td></td>
 </table>
 
+### Compared to Factor
+Skov is based on Factor, which is a fantastic system, but has certain drawbacks:
+<table>
+<tr><th>Skov</th><th>Factor</th></tr>
+<tr><td>stack shufflers are completely unneccessary</td><td>stack shufflers are a necessary evil</td></td>
+<tr><td>most dataflow combinators are unnecessary</td><td>dataflow combinators are used all the time</td></td>
+<tr><td>the structure of the code is displayed explicitly</td><td>the structure of the code is completely lost; it has to be reconstructed by simulating the stack in your head</td></td>
+<tr><td>friendly to beginners/newcomers</td><td>newcomers run away screaming (I guess) (and the velociraptor mascot is probably not the main reason)</td></td>
+</table>
+
+### Compared to Lisp
+<table>
+<tr><th>Skov</th><th>Lisp</th></tr>
+<tr><td>really no syntax</td><td>no syntax, except for a lot of parentheses</td></td>
+<tr><td>the structure of the code is displayed explicitly</td><td>the structure of the code is still hidden under nested parentheses</td></td>
+<tr><td>data flow is easy to follow, from top to bottom</td><td>data flow is not so obvious, it is from inside to outside, and often from right to left</td></td>
+</table>
 
 ### Compared to other visual languages
 
@@ -30,12 +47,3 @@
 - no installation process required
 - batteries included: there are vocabularies for most common tasks
 - a child can use it
-
-### Compared to Factor
-Skov is based on Factor, which is a fantastic system, but has certain drawbacks:
-<table>
-<tr><th>Skov</th><th>Factor</th></tr>
-<tr><td>stack shufflers are completely unneccessary</td><td>stack shufflers are a necessary evil</td></td>
-<tr><td>most dataflow combinators are unnecessary</td><td>dataflow combinators are used all the time</td></td>
-<tr><td>friendly to beginners/newcomers</td><td>newcomers run away screaming (I guess) (and the velociraptor mascot is probably not the main reason)</td></td>
-</table>
