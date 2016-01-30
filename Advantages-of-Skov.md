@@ -11,8 +11,6 @@
 <tr><td>the structure of the program is obvious</td><td>the structure of the program is hidden under syntax</td></td>
 <tr><td>syntax errors are impossible</td><td>syntax errors are very common</td></td>
 <tr><td>giving too many arguments to a function is impossible</td><td>giving too many arguments to a function is a relatively common mistake</td></td>
-<tr><td></td><td></td></td>
-<tr><td></td><td></td></td>
 </table>
 
 ### Compared to Factor
@@ -39,7 +37,7 @@ Skov is based on Factor, which is a fantastic system, but has certain drawbacks:
 <tr><th>Skov</th><th>The average visual language</th></tr>
 <tr><td>the graph is rendered automatically</td><td>the user must place nodes manually, spending more time doing interior decoration than programming</td></td>
 <tr><td>functional</td><td>a lot of visual systems are imperative block-based languages with few advantages compared to text languages</td></td>
-<tr><td>general-purpose</td><td>a lot of visual systems are domain-specific (3D-rendering, simulation, ...)
+<tr><td>general-purpose</td><td>a lot of visual systems are domain-specific (3D-rendering, simulation)
 </table>
 
 ### Other advantages
