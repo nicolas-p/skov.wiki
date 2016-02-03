@@ -6,7 +6,7 @@
 - make graphs take less space on the screen
 - add dialog to choose between words that have the same name
 - add preference window to select interactive vocabularies
-- when the H key is pressed on a word, the help browser should display this word
+- add a completion popup when the user presses TAB
 
 ### Programming
 - add text nodes
