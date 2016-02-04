@@ -7,7 +7,7 @@
 - add dialog to choose between words that have the same name
 - add preference window to select interactive vocabularies
 - add a completion popup when the user presses TAB
-- ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system
+- ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system (already done on Mac)
 
 ### Programming
 - add text nodes
