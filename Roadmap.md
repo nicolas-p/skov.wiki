@@ -12,7 +12,7 @@
 - when the user presses W with the cursor on a connector, a new word should be added with the connection already made
 
 ### Programming
-- add limited access to the object system (defining tuple classes with automatic generation of constructors, accessors, mutators and destructors)
+- add the possibility of defining initial values for tuple slots
 - add a variadic word to replace `1array`, `2array`, `3array` and `4array`
 
 ### Other technical stuff
