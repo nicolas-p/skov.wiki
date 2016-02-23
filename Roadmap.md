@@ -5,7 +5,6 @@
 - add dialog to choose between words that have the same name
 - add preference window to select interactive vocabularies
 - add a completion popup when the user presses TAB
-- ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system (already done on Mac)
 - make the result button appear immediately when needed
 - display unconnected nodes closer to the graph
 - when the user presses W with the cursor on a connector, a new word should be added with the connection already made
@@ -22,3 +21,6 @@
 ### Documentation
 - put documentation on the Web
 - adapt Factor's documentation browser to Skov
+
+### Non-Mac platforms
+- ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system
