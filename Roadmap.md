@@ -1,5 +1,4 @@
 ### User interface
-- improve scrolling in vocabulary list
 - add scrolling to definition area
 - improve node colours/appearance
 - make graph rendering faster
