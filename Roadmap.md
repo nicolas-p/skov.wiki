@@ -1,4 +1,5 @@
 ### User interface
+- replace plus buttons with something better
 - add scrolling to definition area
 - improve node colours/appearance
 - make graph rendering faster
