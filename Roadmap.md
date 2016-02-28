@@ -5,7 +5,6 @@
 - add dialog to choose between words that have the same name
 - add preference window to select interactive vocabularies
 - add a completion popup when the user presses TAB
-- make the result button appear immediately when needed
 - when the user presses W with the cursor on a connector, a new word should be added with the connection already made
 
 ### Programming
