@@ -9,6 +9,7 @@
 
 ### Programming
 - add the possibility of defining initial values for tuple slots
+- add the possibility of defining class methods
 - add a variadic word to replace `1array`, `2array`, `3array` and `4array`
 
 ### Other technical stuff
