@@ -14,12 +14,9 @@
 
 ### Other technical stuff
 - put user code into a different image or at least allow exporting vocabularies to a separate image
-- decide what vocabularies should be included in the image
-- when a Skov word is deleted, the underlying Factor word should be deleted too
 
 ### Documentation
-- put documentation on the Web
-- adapt Factor's documentation browser to Skov
+- adapt Factor's documentation to Skov
 
 ### Non-Mac platforms
 - ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system
