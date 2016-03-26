@@ -14,7 +14,6 @@
 
 ### Other technical stuff
 - allow exporting and importing vocabularies as text files
-- incomplete graphs do not always display an error icon
 
 ### Documentation
 - adapt Factor's documentation to Skov
@@ -24,3 +23,4 @@
 
 ### Bugs
 - vocabularies are not added correctly to interactive-vocabs
+- incomplete graphs do not always display an error icon
