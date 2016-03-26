@@ -1,6 +1,6 @@
 ### User interface
 - add scrolling to definition area
-- improve node colours/appearance
+- make Retina images
 - make graph rendering faster
 - add dialog to choose between words that have the same name
 - add preference window to select interactive vocabularies
