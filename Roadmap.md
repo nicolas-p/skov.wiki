@@ -13,10 +13,13 @@
 - add a variadic word to replace `1array`, `2array`, `3array` and `4array`
 
 ### Other technical stuff
-- put user code into a different image or at least allow exporting vocabularies to a separate image
+- allow exporting and importing vocabularies as text files
 
 ### Documentation
 - adapt Factor's documentation to Skov
 
 ### Non-Mac platforms
 - ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system
+
+### Bugs
+- vocabularies are not added correctly to interactive-vocabs
