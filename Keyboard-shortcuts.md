@@ -38,4 +38,5 @@
 <tr><td>down</td><td>Show next word</td></tr>
 <tr><td>backspace</td><td>Run word and show result</td></tr>
 <tr><td>control + s</td><td>Save</td></tr>
+<tr><td>control + l</td><td>Load code from the <i>work</i> directory</td></tr>
 </table>
