@@ -12,9 +12,6 @@
 - add the possibility of defining class methods
 - add a variadic word to replace `1array`, `2array`, `3array` and `4array`
 
-### Other technical stuff
-- allow exporting and importing vocabularies as text files
-
 ### Documentation
 - adapt Factor's documentation to Skov
 
