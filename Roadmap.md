@@ -5,7 +5,8 @@
 - add dialog to choose between words that have the same name
 - add preference window to select interactive vocabularies
 - add a completion popup when the user presses TAB
-- make connectors bigger when they are under the cursor 
+- make connectors bigger when they are under the cursor
+- replace slot nodes with a table
 
 ### Programming
 - add the possibility of defining initial values for tuple slots
