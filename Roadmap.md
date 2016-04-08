@@ -19,5 +19,5 @@
 - ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system
 
 ### Bugs
-- vocabularies are not added correctly to interactive-vocabs
+- vocab-gadgets are not always displayed with the correct margin
 - incomplete graphs do not always display an error icon
