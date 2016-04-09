@@ -16,6 +16,7 @@
 
 ### Documentation
 - adapt Factor's documentation to Skov
+- remove method listings from browser
 
 ### Non-Mac platforms
 - ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system
