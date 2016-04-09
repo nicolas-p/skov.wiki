@@ -12,6 +12,7 @@
 - add the possibility of defining initial values for tuple slots
 - add the possibility of defining class methods
 - add a variadic word to replace `1array`, `2array`, `3array` and `4array`
+- find a more reliable way of identifying quoted inputs than looking for the "quot" string
 
 ### Documentation
 - adapt Factor's documentation to Skov
