@@ -27,3 +27,6 @@
 
 ### Problems with particular words
 - `times` : how to write `1/2 10 [ sq ] times .` ?
+
+### Other
+- write Skov version in exported files
