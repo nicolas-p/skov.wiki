@@ -22,4 +22,14 @@ The following table gives the correspondence of function names between Skov and 
 <tr><td>  </td><td>  </td><td>  </td><td>  </td><td> head </td><td>  </td></tr>
 <tr><td>  </td><td>  </td><td>  </td><td>  </td><td> tail </td><td>  </td></tr>
 <tr><td> 2 map </td><td> 2map </td><td>  </td><td>  </td><td> zipWith </td><td>  </td></tr>
+<tr><td>  </td><td>  </td><td>  </td><td>  </td><td> intersperse </td><td>  </td></tr>
+<tr><td>  </td><td>  </td><td>  </td><td>  </td><td> intercalate </td><td>  </td></tr>
+<tr><td>  </td><td>  </td><td>  </td><td>  </td><td> transpose </td><td>  </td></tr>
+<tr><td> concat </td><td> concat </td><td>  </td><td>  </td><td> concat </td><td>  </td></tr>
+<tr><td>  </td><td>  </td><td>  </td><td>  </td><td> iterate </td><td>  </td></tr>
+<tr><td>  </td><td>  </td><td>  </td><td>  </td><td> takeWhile </td><td>  </td></tr>
+<tr><td>  </td><td>  </td><td>  </td><td>  </td><td> dropWhile </td><td>  </td></tr>
+<tr><td>  </td><td>  </td><td>  </td><td>  </td><td> span </td><td>  </td></tr>
+<tr><td> natural sort </td><td> natural-sort </td><td>  </td><td>  </td><td> sort </td><td>  </td></tr>
+<tr><td>  </td><td>  </td><td>  </td><td>  </td><td> group </td><td>  </td></tr>
 </table>
