@@ -16,6 +16,8 @@ The following table gives the correspondence of function names between Skov and 
 <tr><td>  </td><td>  </td><td>  </td><td>  </td><td> scanr </td><td>  </td></tr>
 <tr><td>  </td><td>  </td><td>  </td><td>  </td><td> scanl1 </td><td>  </td></tr>
 <tr><td>  </td><td>  </td><td>  </td><td>  </td><td> scanr1 </td><td>  </td></tr>
+<tr><td> accumulate </td><td> accumulate </td><td>  </td><td>  </td><td>  </td><td>  </td></tr>
+<tr><td> accumulate* </td><td> accumulate* </td><td>  </td><td>  </td><td>  </td><td>  </td></tr>
 <tr><td> neg </td><td> neg </td><td>  </td><td>  </td><td> negate </td><td>  </td></tr>
 <tr><td>  </td><td>  </td><td>  </td><td>  </td><td> head </td><td>  </td></tr>
 <tr><td>  </td><td>  </td><td>  </td><td>  </td><td> tail </td><td>  </td></tr>
