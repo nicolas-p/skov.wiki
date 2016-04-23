@@ -2,6 +2,8 @@ The following table gives the correspondence of function names between Skov and 
 
 <table>
 <tr><th> Skov </th><th> Factor </th><th> Racket </th><th> Clojure </th><th> Haskell </th><th> Python </th><th> Julia </th></tr>
+<tr><td> true </td><td> t </td><td>  </td><td>  </td><td>  </td><td> True </td><td>  </td></tr>
+<tr><td> false </td><td> f </td><td>  </td><td>  </td><td>  </td><td> False </td><td>  </td></tr>
 <tr><td> add </td><td> + </td><td> + </td><td> + </td><td> + </td><td> + </td><td> + </td></tr>
 <tr><td> sub </td><td> - </td><td> - </td><td> - </td><td> - </td><td> - </td><td> - </td></tr>
 <tr><td> mul </td><td> * </td><td> * </td><td> * </td><td> * </td><td> * </td><td> * </td></tr>
