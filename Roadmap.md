@@ -1,5 +1,5 @@
 ### User interface
-- make graph rendering faster
+- improve graph rendering when outputs are used several times
 - add dialog to choose between words that have the same name
 - add a completion popup when the user presses TAB
 - make connectors bigger when they are under the cursor
