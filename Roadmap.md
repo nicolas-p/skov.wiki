@@ -22,7 +22,6 @@
 
 ### Bugs
 - vocab-gadgets are not always displayed with the correct margin
-- incomplete graphs do not always display an error icon (fixed ?)
 
 ### Problems with particular words
 - `times` : how to write `1/2 10 [ sq ] times .` ?
