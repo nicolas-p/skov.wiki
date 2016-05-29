@@ -12,9 +12,6 @@
 - make variadic words more general (`array`, `if`)
 - find a more reliable way of identifying quoted inputs than looking for the "quot" string
 
-### Implementation
-- give the tree structure to the compiler directly (how to handle quotations?)
-
 ### Documentation
 - adapt Factor's documentation to Skov
 - remove method listings from browser
