@@ -14,7 +14,6 @@
 
 ### Documentation
 - adapt Factor's documentation to Skov
-- remove method listings from browser
 - split stack effects into inputs and outputs
 
 ### Bugs
