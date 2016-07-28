@@ -1,7 +1,6 @@
 ### User interface
 - add dialog to choose between words that have the same name
 - add a completion popup when the user presses TAB
-- make connectors bigger when they are under the cursor
 - scroll vocabulary list when the selected word is not visible
 - allow drawing a rectangle around code to factor it automatically
 
