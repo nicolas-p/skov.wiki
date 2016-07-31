@@ -1,6 +1,9 @@
 ### Flat rather than nested
 Lisp represents code as nested s-expressions. Other languages use a combination of flat and nested constructs. In Skov, everything is flat: you don't have to keep track of what is inside what. Things are displayed on top of each other, not inside one another.
 
+### Top-down, not left-right
+Code in Skov is represented with data flowing the top to bottom. Other visual languages represent data flowing from left to right, but any left-right or right-left convention is arbitrary. Different cultures interpret left and right differently. Top and bottom are different because of a universal property: gravity. In Skov you can think of data naturally falling down by gravity. Another reason for this orientation is that if you have a word that computes one result from several different inputs, the code will naturally look like a real tree.
+
 ### Batteries included
 You shouldn't need to look elsewhere to find the libraries you want. The Skov image you already have should cover all your needs. This goal is impossible to realise but the principle should be followed as far as possible.
 
