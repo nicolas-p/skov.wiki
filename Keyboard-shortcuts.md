@@ -34,8 +34,9 @@
 <tr><td>E</td><td>Edit the word under the cursor</td></tr>
 <tr><td>right</td><td>More inputs on the word under the cursor</td></tr>
 <tr><td>left</td><td>Less inputs on the word under the cursor</td></tr>
-<tr><td>up</td><td>Show previous word</td></tr>
-<tr><td>down</td><td>Show next word</td></tr>
+<tr><td>up</td><td>Show previous word or completion</td></tr>
+<tr><td>down</td><td>Show next word or completion</td></tr>
+<tr><td>tab</td><td>Show available word completions</td></tr>
 <tr><td>backspace</td><td>Run word and show result</td></tr>
 <tr><td>control + S</td><td>Save</td></tr>
 <tr><td>control + L</td><td>Load code from the <i>work</i> directory</td></tr>
