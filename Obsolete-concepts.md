@@ -7,3 +7,4 @@ Skov has no need for the following concepts:
 - code formatting
 - indentation
 - syntax errors
+- stack effect checking
