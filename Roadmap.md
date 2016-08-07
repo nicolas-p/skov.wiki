@@ -8,6 +8,7 @@
 - make variadic words more general (`array`, `if`)
 - find a more reliable way of identifying quoted inputs than looking for the "quot" string
 - when the user removes a tuple classe, it should be removed completely
+- find a new implementation for `if`, `while` and `until`
 
 ### Documentation
 - adapt Factor's documentation to Skov
