@@ -8,8 +8,9 @@
 - add the possibility of defining class methods (multimethods if possible)
 - make variadic words more general (`array`, `if`)
 - find a more reliable way of identifying quoted inputs than looking for the "quot" string
-- when the user removes a tuple classe, it should be removed completely
+- when the user removes a tuple class, it should be removed completely
 - find a new implementation for `if`, `while` and `until`
+- add destructors for all already existing tuple classes
 
 ### Documentation
 - adapt Factor's documentation to Skov
