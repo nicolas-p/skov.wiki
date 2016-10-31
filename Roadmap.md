@@ -1,5 +1,4 @@
 ### User interface
-- make the graph rendering algorithm much more intelligent
 - scroll vocabulary list when the selected word is not visible
 - allow drawing a rectangle around code to factor it automatically
 
