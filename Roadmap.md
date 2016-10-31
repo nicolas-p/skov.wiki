@@ -5,10 +5,10 @@
 ### Programming
 - add the possibility of defining initial values for tuple slots
 - add the possibility of defining class methods (multimethods if possible)
-- make variadic words more general (`array`, `if`)
+- _make variadic words more general (`array`, `if`)_
 - find a more reliable way of identifying quoted inputs than looking for the "quot" string
-- when the user removes a tuple class, it should be removed completely
-- find a new implementation for `if`, `while` and `until`
+- _when the user removes a tuple class, it should be removed completely_
+- _find a new implementation for `if`, `while` and `until`_
 - add destructors for all already existing tuple classes
 
 ### Documentation
@@ -22,7 +22,7 @@
 - `times` : how to write `1/2 10 [ sq ] times .` ?
 
 ### Other
-- automatically execute words imported from files
+- _automatically execute words imported from files_
 
 ### Non-Mac platforms
 - ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system
