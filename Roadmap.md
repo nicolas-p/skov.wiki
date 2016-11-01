@@ -11,7 +11,6 @@
 
 ### Documentation
 - adapt Factor's documentation to Skov
-- split stack effects into inputs and outputs
 
 ### Bugs
 - vocab-gadgets are not always displayed with the correct margin
