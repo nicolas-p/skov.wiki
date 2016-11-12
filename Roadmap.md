@@ -4,11 +4,12 @@
 - fix layout when two nodes are connected to the same output
 - allow the use of the Escape key when renaming a node
 - make the activate/deactivate button light grey instead of blue
+- adapt the thickness of connections depending on screen resolution (Retina or not)
 
 ### Programming
 - add the possibility of defining initial values for tuple slots
 - add the possibility of defining class methods (multimethods if possible)
-- **make variadic words more general (`array`, `if`)**
+- make variadic words more general (`array`, `if`)
 - find a more reliable way of identifying quoted inputs than looking for the "quot" string
 - add destructors for all already existing tuple classes
 
