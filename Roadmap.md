@@ -1,6 +1,9 @@
 ### User interface
 - scroll vocabulary list when the selected word is not visible
 - allow drawing a rectangle around code to factor it automatically
+- fix layout when two nodes are connected to the same output
+- allow the use of the Escape key when renaming a node
+- make the activate/deactivate button light grey instead of blue
 
 ### Programming
 - add the possibility of defining initial values for tuple slots
