@@ -16,7 +16,7 @@
 - adapt Factor's documentation to Skov
 
 ### Bugs
-- vocab-gadgets are not always displayed with the correct margin
+- bug with scrollers
 
 ### Problems with particular words
 
