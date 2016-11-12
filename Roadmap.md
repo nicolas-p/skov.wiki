@@ -16,12 +16,14 @@
 
 ### Bugs
 - bug with scrollers
+- impossible to search for vocabs in the browser
+- vocabulary index only shows accessors and scratchpad
 
 ### Problems with particular words
 
 
 ### Other
-
+- export all the vocabularies in the same folder
 
 ### Non-Mac platforms
 - ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system
