@@ -3,7 +3,6 @@
 - allow drawing a rectangle around code to factor it automatically
 - allow the use of the Escape key when renaming a node
 - improve the activate/deactivate button in the help browser
-- adapt the thickness of connections depending on screen resolution (Retina or not)
 
 ### Programming
 - add the possibility of defining initial values for tuple slots
@@ -22,7 +21,7 @@
 
 
 ### Other
-- **automatically execute words imported from files**
+
 
 ### Non-Mac platforms
 - ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system
