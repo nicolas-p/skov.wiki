@@ -1,6 +1,9 @@
 ### User interface
 - scroll vocabulary list when the selected word is not visible
 - allow drawing a rectangle around code to factor it automatically
+- allow moving words, classes and vocabs in the hierarchy
+- allow duplicating words
+- allow moving words up and down in a vocab
 - allow the use of the Escape key when renaming a node
 - improve the activate/deactivate button in the help browser
 
