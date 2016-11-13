@@ -23,7 +23,7 @@
 
 
 ### Other
-- export all the vocabularies in the same folder
+
 
 ### Non-Mac platforms
 - ship the *Linux Biolinum* font with Skov and use it in the interface without installing it on the system
