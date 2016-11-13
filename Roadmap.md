@@ -6,6 +6,7 @@
 - allow moving words up and down in a vocab
 - allow the use of the Escape key when renaming a node
 - improve the activate/deactivate button in the help browser
+- draw a special connection for quotations
 
 ### Programming
 - add the possibility of defining initial values for tuple slots
