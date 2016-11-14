@@ -7,6 +7,7 @@
 - allow the use of the Escape key when renaming a node
 - improve the activate/deactivate button in the help browser
 - draw a special connection for quotations
+- allow left and right key to navigate between word and result
 
 ### Programming
 - add the possibility of defining initial values for tuple slots
@@ -22,6 +23,7 @@
 - bug with scrollers
 - impossible to search for vocabs in the browser
 - vocabulary index only shows accessors and scratchpad
+- pressing Return on a pure word displays an error message
 
 ### Problems with particular words
 
