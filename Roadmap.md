@@ -6,7 +6,6 @@
 - allow moving words up and down in a vocab
 - allow the use of the Escape key when renaming a node
 - improve the activate/deactivate button in the help browser
-- draw a special connection for quotations
 - allow left and right key to navigate between word and result
 
 ### Programming
