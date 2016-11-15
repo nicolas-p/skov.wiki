@@ -22,7 +22,6 @@
 - bug with scrollers
 - impossible to search for vocabs in the browser
 - vocabulary index only shows accessors and scratchpad
-- pressing Return on a pure word displays an error message
 
 ### Problems with particular words
 
