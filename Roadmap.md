@@ -7,6 +7,7 @@
 - allow the use of the Escape key when renaming a node
 - improve the activate/deactivate button in the help browser
 - allow left and right key to navigate between word and result
+- add little arcs above lambda inputs
 
 ### Programming
 - add the possibility of defining initial values for tuple slots
