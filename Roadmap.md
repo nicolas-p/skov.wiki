@@ -6,7 +6,6 @@
 - allow moving words up and down in a vocab
 - allow the use of the Escape key when renaming a node
 - allow left and right key to navigate between word and result
-- add little arcs above lambda inputs
 
 ### Programming
 - add the possibility of defining initial values for tuple slots
