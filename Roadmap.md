@@ -6,6 +6,7 @@
 - allow moving words up and down in a vocab
 - allow the use of the Escape key when renaming a node
 - allow left and right key to navigate between word and result
+- display separate graphs side by side, not on top of each other
 
 ### Programming
 - add the possibility of defining initial values for tuple slots
