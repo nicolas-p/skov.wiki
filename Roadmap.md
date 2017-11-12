@@ -7,7 +7,6 @@
 - allow moving words up and down in a vocab
 - allow the use of the Escape key when renaming a node
 - add completion and choice for ambiguous words
-- enable anti-aliasing
 - remove the last bitmaps, draw everything with OpenGL
 
 ### Programming
