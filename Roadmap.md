@@ -23,7 +23,7 @@
 - vocabulary index only shows accessors and scratchpad
 
 ### Problems with particular words
-- 'compose' should be variadic
+- 'map' should be variadic (up to 3 sequences)
 
 
 ### Other
