@@ -14,4 +14,4 @@ The Skov image contains a lot of vocabularies and words but you don't need every
 Skov code is represented as a hierarchy of objects. When code is compiled, it is turned into different successive representations as objects, but it is never converted into textual code.
 
 ### No hand-formatting
-Textual programming languages force you to format the code manually. You can change the layout of the code independently of its meaning. Other graph-based visual languages require you to arrange the nodes yourself to make a pretty graph. Skov doesn't give you any control over code layout. The graph is displayed automatically. If the result looks bad, it means the algorithm should be improved, it doesn't mean the user should do it instead.
+Textual programming languages force you to format the code manually. You can change the layout of the code independently of its meaning. Other graph-based visual languages require you to arrange the nodes yourself to make a pretty graph. Skov doesn't give you any control over code layout.
