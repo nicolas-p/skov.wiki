@@ -24,7 +24,7 @@
 
 ### Problems with particular words
 - 'map' should be variadic (up to 3 sequences)
-- 'append' should be variadic
+- there should be variadic '&&' and '||'
 
 
 ### Other
