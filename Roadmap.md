@@ -21,7 +21,6 @@
 - bug with scrollers
 - impossible to search for vocabs in the browser
 - vocabulary index only shows accessors and scratchpad
-- _**import/export probably broken since the removal of subtree nodes**_
 
 ### Problems with particular words
 - 'map' should be variadic (up to 3 sequences)
