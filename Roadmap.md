@@ -6,7 +6,7 @@
 - allow duplicating words
 - allow moving words up and down in a vocab
 - allow the use of the Escape key when renaming a node
-- add completion and choice for ambiguous words
+- _**add completion and choice for ambiguous words**_
 - remove the last bitmaps, draw everything with OpenGL
 
 ### Programming
@@ -21,7 +21,7 @@
 - bug with scrollers
 - impossible to search for vocabs in the browser
 - vocabulary index only shows accessors and scratchpad
-- import/export probably broken since the removal of subtree nodes
+- _**import/export probably broken since the removal of subtree nodes**_
 
 ### Problems with particular words
 - 'map' should be variadic (up to 3 sequences)
