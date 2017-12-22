@@ -6,8 +6,7 @@
 - allow duplicating words
 - allow moving words up and down in a vocab
 - allow the use of the Escape key when renaming a node
-- _**add completion and choice for ambiguous words**_
-- remove the last bitmaps, draw everything with OpenGL
+- remove the last bitmaps (activate button)
 
 ### Programming
 - add object definitions
@@ -28,6 +27,7 @@
 
 
 ### Other
+- use only the "target" slot instead of both "target" and "completion"?
 
 
 ### Non-Mac platforms
