@@ -1,9 +1,6 @@
 ### User interface
 - scroll vocabulary list when the selected word is not visible
-- allow copy/paste of a cell (with all the tree above it)
-- allow drag-and-drop of a cell (with all the tree above it) on an empty cell
-- allow moving words, classes and vocabs in the hierarchy
-- allow duplicating words
+- allow cut/copy/paste of any element (vocab/word/node)
 - allow moving words up and down in a vocab
 - allow the use of the Escape key when renaming a node
 - remove the last bitmaps (activate button)
