@@ -1,9 +1,7 @@
 ### User interface
 - scroll vocabulary list when the selected word is not visible
 - allow cut/copy/paste of any element (vocab/word/node)
-- allow moving words up and down in a vocab
 - allow the use of the Escape key when renaming a node
-- remove the last bitmaps (activate button)
 
 ### Programming
 - add object definitions
@@ -17,6 +15,7 @@
 - bug with scrollers
 - impossible to search for vocabs in the browser
 - vocabulary index only shows accessors and scratchpad
+- some accessors become mutators when exported and imported
 
 ### Problems with particular words
 - 'map' should be variadic (up to 3 sequences)
