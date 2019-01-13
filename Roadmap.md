@@ -7,6 +7,7 @@
 - add object definitions
 - add the possibility of defining initial values for tuple slots
 - add the possibility of defining class methods (multimethods if possible)
+- when Factor words have several outputs, return a sequence instead
 
 ### Documentation
 - adapt Factor's documentation to Skov
